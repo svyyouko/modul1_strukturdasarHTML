@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company Profile - Solusi Bisnis Digital</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <style>
+    /* Mengatur font agar lebih elegan */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8f9fa;
+    }
+    
+    /* Efek hover pada card */
+    .card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border: none;
+      border-radius: 10px;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    /* Efek hover interaktif pada tombol card */
+    .btn-custom {
+      background-color: #0d6efd;
+      color: white;
+      transition: all 0.3s ease;
+      border-radius: 25px;
+    }
+    .btn-custom:hover {
+      background-color: #ffc107; /* Berubah menjadi kuning (warning) saat di-hover */
+      color: #212529;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    /* Styling Footer */
+    footer {
+      background-color: #212529;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Solusi Bisnis Digital</a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#services">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container mt-5 mb-5">
+    
+    <section id="about" class="mb-5">
+      <h2 class="text-center mb-4">Informasi Perusahaan</h2>
+      <div class="table-responsive shadow-sm rounded">
+        <table class="table table-striped table-bordered table-hover mb-0">
+          <thead class="table-primary">
+            <tr>
+              <th>Atribut Perusahaan</th>
+              <th>Detail Informasi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Nama Perusahaan</strong></td>
+              <td>PT Bisnis Digital</td>
+            </tr>
+            <tr>
+              <td><strong>Tahun Berdiri</strong></td>
+              <td>2020</td>
+            </tr>
+            <tr>
+              <td><strong>Jumlah Karyawan</strong></td>
+              <td>150+ Profesional</td>
+            </tr>
+            <tr>
+              <td><strong>Lokasi Kantor Pusat</strong></td>
+              <td>Gedung Kita-kita, Kalimantan Selatan</td>
+            </tr>
+            <tr>
+              <td><strong>Fokus Industri</strong></td>
+              <td>Teknologi Informasi & Pemasaran Digital</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <hr class="my-5">
+
+    <section id="services">
+      <h2 class="text-center mb-4">Layanan Unggulan Kami</h2>
+      <div class="row g-4">
+        
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://picsum.photos/id/0/400/250" class="card-img-top" alt="Manajemen Basis Data">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Manajemen Basis Data</h5>
+              <p class="card-text text-muted">Perancangan arsitektur data (ERD), normalisasi, dan integrasi sistem MySQL untuk mengamankan aset informasi bisnis klien.</p>
+              <a href="#" class="btn btn-custom mt-auto align-self-start">Selengkapnya</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://picsum.photos/id/119/400/250" class="card-img-top" alt="Pengembangan Web">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Pengembangan Web</h5>
+              <p class="card-text text-muted">Pembuatan website responsif menggunakan HTML, CSS, Bootstrap, serta pengelolaan *version control* menggunakan GitHub.</p>
+              <a href="#" class="btn btn-custom mt-auto align-self-start">Selengkapnya</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://picsum.photos/id/180/400/250" class="card-img-top" alt="Optimasi SEO">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Riset & Optimasi SEO</h5>
+              <p class="card-text text-muted">Strategi digital marketing melalui analisis Google Trends, riset kata kunci, dan penerapan metadata untuk meningkatkan konversi organik.</p>
+              <a href="#" class="btn btn-custom mt-auto align-self-start">Selengkapnya</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="text-center py-4 mt-auto">
+    <div class="container">
+      <h5 class="mb-3">Hubungi Kami</h5>
+      <p class="mb-1">Email: email@email.co.id | Telepon: (088) 1234-5678</p>
+      <div class="mb-3">
+        <a href="#" class="text-white me-3 text-decoration-none">Instagram</a>
+        <a href="#" class="text-white me-3 text-decoration-none">LinkedIn</a>
+        <a href="#" class="text-white text-decoration-none">GitHub</a>
+      </div>
+      <small class="text-white-50">&copy; 2026 PT Bisnis Digital. Hak Cipta Dilindungi.</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aplikasi To-Do List</title>
+    <style>
+        .btn-hapus {
+            margin-left: 10px;
+            color: white;
+            background-color: red;
+            border: none;
+            cursor: pointer;
+            padding: 2px 6px;
+        }
+    </style>
+</head>
+<body>
+    <h2>To-Do List Sederhana</h2>
+    <input type="text" id="input-todo" placeholder="Ketik tugas baru...">
+    <button onclick="tambahTugas()">Tambah</button>
+    <ul id="daftar-tugas"></ul>
+
+    <script>
+        var tugas = [];
+        
+        function tambahTugas() {
+            var inputElement = document.getElementById("input-todo");
+            if (inputElement.value.trim() !== "") {
+                tugas.push(inputElement.value);
+                inputElement.value = "";
+                tampilkanDaftar();
+            }
+        }
+        
+        function tampilkanDaftar() {
+            var daftarElement = document.getElementById("daftar-tugas");
+            daftarElement.innerHTML = "";
+            
+            for (let i = 0; i < tugas.length; i++) {
+                daftarElement.innerHTML += "<li>" + tugas[i] + 
+                    " <button class='btn-hapus' onclick='hapusTugas(" + i + ")'>Hapus</button></li>";
+            }
+        }
+
+        function hapusTugas(index) {
+            tugas.splice(index, 1);
+            
+            tampilkanDaftar();
+        }
+    </script>
+</body>
+</html>
